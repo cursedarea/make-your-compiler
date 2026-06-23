@@ -1,0 +1,12 @@
+# Iterative Fibonacci (no functions yet — see docs/09-next-steps.md)
+let a = 0;
+let b = 1;
+let count = 10;
+
+while (count > 0) {
+    print a;
+    let next = a + b;
+    a = b;
+    b = next;
+    count = count - 1;
+}
