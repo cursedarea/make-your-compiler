@@ -1,5 +1,8 @@
 # 🍒 MiniLang Compiler — Build Your Own Compiler (With AI & Without AI)
 
+[![Tests](https://github.com/cursedarea/make-your-compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/cursedarea/make-your-compiler/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A complete, working compiler for a tiny language called **MiniLang**, built from scratch in Python.
 This repo doubles as a **teaching guide**: it shows the exact steps to build a compiler *manually*
 (understanding every line yourself) and the exact steps to build the same compiler *with AI assistance*
