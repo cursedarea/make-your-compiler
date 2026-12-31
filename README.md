@@ -25,7 +25,7 @@ The actual compiler code in `src/` is the same either way — the **process** of
 ## Repo structure
 
 ```
-mini-compiler/
+make-your-compiler/
 ├── README.md                  ← you are here
 ├── LICENSE
 ├── .gitignore
@@ -60,7 +60,7 @@ mini-compiler/
 
 ```bash
 git clone https://github.com/cursedarea/make-your-compiler.git
-cd mini-compiler
+cd make-your-compiler
 python3 src/compiler.py examples/hello.mini
 ```
 
@@ -106,7 +106,7 @@ Supported: integer arithmetic (`+ - * /`), comparisons (`> < == >= <= !=`), vari
 ## Pushing this to your GitHub
 
 ```bash
-cd mini-compiler
+cd make-your-compiler
 git init
 git add .
 git commit -m "Initial commit: MiniLang compiler + build guide"
