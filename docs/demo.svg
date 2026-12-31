@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="325" viewBox="0 0 900 325" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" xml:space="preserve">
+  <rect width="900" height="325" rx="12" fill="#0d1117"/>
+  <path d="M12 0h876a12 12 0 0 1 12 12v24H0V12A12 12 0 0 1 12 0z" fill="#161b22"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/><circle cx="42" cy="18" r="6" fill="#ffbd2e"/><circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="23" text-anchor="middle" fill="#8b949e" font-size="12">MiniLang Compiler — quick start</text>
+  <text x="20" y="58" fill="#7ee787">$ python3 src/compiler.py examples/hello.mini</text>
+  <text x="20" y="75" fill="#c9d1d9">5</text>
+  <text x="20" y="92" fill="#c9d1d9">8</text>
+  <text x="20" y="109" fill="#c9d1d9"></text>
+  <text x="20" y="126" fill="#7ee787">$ python3 src/compiler.py examples/fib.mini</text>
+  <text x="20" y="143" fill="#c9d1d9">0</text>
+  <text x="20" y="160" fill="#c9d1d9">1</text>
+  <text x="20" y="177" fill="#c9d1d9">1</text>
+  <text x="20" y="194" fill="#c9d1d9">2</text>
+  <text x="20" y="211" fill="#c9d1d9">3</text>
+  <text x="20" y="228" fill="#c9d1d9">5</text>
+  <text x="20" y="245" fill="#c9d1d9">8</text>
+  <text x="20" y="262" fill="#c9d1d9">13</text>
+  <text x="20" y="279" fill="#c9d1d9">21</text>
+  <text x="20" y="296" fill="#c9d1d9">34</text>
+</svg>

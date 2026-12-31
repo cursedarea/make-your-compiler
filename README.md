@@ -2,6 +2,7 @@
 
 [![Tests](https://github.com/cursedarea/make-your-compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/cursedarea/make-your-compiler/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Playground](https://img.shields.io/badge/%F0%9F%8E%AE%20playground-live-ff4d6d.svg)](https://cursedarea.github.io/make-your-compiler/playground/)
 
 A complete, working compiler for a tiny language called **MiniLang**, built from scratch in Python.
 This repo doubles as a **teaching guide**: it shows the exact steps to build a compiler *manually*
@@ -11,6 +12,17 @@ This repo doubles as a **teaching guide**: it shows the exact steps to build a c
 ```
 source code  →  Lexer  →  Tokens  →  Parser  →  AST  →  Codegen  →  Bytecode  →  VM  →  Output
 ```
+
+## 🖥️ Demo
+
+![MiniLang compiler running hello.mini and fib.mini](docs/demo.svg)
+
+## 🎮 Browser Playground
+
+Try MiniLang right in your browser — no install needed:
+**[Open the MiniLang Playground →](https://cursedarea.github.io/make-your-compiler/playground/)**
+
+The playground ([`docs/playground/`](docs/playground/)) is the same lexer → parser → codegen → VM pipeline ported to JavaScript, so it runs entirely client-side.
 
 ## Why this exists
 
@@ -33,6 +45,11 @@ make-your-compiler/
 ├── LICENSE
 ├── .gitignore
 ├── docs/
+│   ├── index.html                     Docs landing page (GitHub Pages)
+│   ├── playground/                    Browser playground (HTML + JS port of the compiler)
+│   │   ├── index.html
+│   │   └── minilang.js
+│   ├── demo.svg                       Terminal demo preview (real output)
 │   ├── 01-compiler-basics.md          What a compiler actually is, the 5 stages
 │   ├── 02-without-ai-lexer.md         Hand-writing the lexer
 │   ├── 03-without-ai-parser-ast.md    Hand-writing the parser + AST
