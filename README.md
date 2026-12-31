@@ -59,7 +59,7 @@ mini-compiler/
 ## Quick start
 
 ```bash
-git clone https://github.com/loveslaw/make-you-compiler.git
+git clone https://github.com/cursedarea/make-your-compiler.git
 cd mini-compiler
 python3 src/compiler.py examples/hello.mini
 ```
